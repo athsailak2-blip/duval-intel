@@ -6,10 +6,14 @@
   "errors": [
     "PRR required - manual process"
   ],
-  "timestamp": "2026-12-08T00:21:27.880283",
+  "timestamp": "2026-12-08T22:13:17.749172",
   "prr_portal_status": {
-    "accessible": false,
-    "error": "HTTPSConnectionPool(host='records.coj.net', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='records.coj.net', port=443) at 0x72ec3cc1e5a0>, 'Connection to records.coj.net timed out. (connect timeout=30)'))"
+    "accessible": true,
+    "status_code": 200,
+    "url": "https://records.coj.net",
+    "has_search": false,
+    "has_submit": true,
+    "has_form": true
   },
   "note": "Code enforcement data requires Public Records Request (PRR) submission"
 }
