@@ -2,14 +2,18 @@
   "source_id": "duval_code_enforcement",
   "records_fetched": 0,
   "new_records": [],
-  "updated_cursor": "2026-12-11",
+  "updated_cursor": "2026-12-12",
   "errors": [
     "PRR required - manual process"
   ],
-  "timestamp": "2026-12-11T04:10:57.690937",
+  "timestamp": "2026-12-12T03:57:59.281962",
   "prr_portal_status": {
-    "accessible": false,
-    "error": "HTTPSConnectionPool(host='jacksonvillefl.govqa.us', port=443): Read timed out. (read timeout=30)"
+    "accessible": true,
+    "status_code": 200,
+    "url": "https://records.coj.net",
+    "has_search": false,
+    "has_submit": true,
+    "has_form": true
   },
   "note": "Code enforcement data requires Public Records Request (PRR) submission"
 }
